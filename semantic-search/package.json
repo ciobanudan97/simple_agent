@@ -1,0 +1,20 @@
+{
+  "name": "pdf-rag",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@langchain/community": "^1.0.0",
+    "@types/node": "^24.10.0",
+    "pdf-parse": "^1.1.1",
+    "typescript": "^5.9.3"
+  }
+}
